@@ -7,5 +7,7 @@
 127.0.0.1 algashop-product-image.algashop.localstack
 
 127.0.0.1 algashop-authorization-server
+127.0.0.1 auth.algashop.local
+127.0.0.1 admin.algashop.local
 
 127.0.0.1 algashop-ecommerce
