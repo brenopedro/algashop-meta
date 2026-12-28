@@ -1,8 +1,8 @@
 #!/bin/bash
 
-export AWS_ACCESS_KEY_ID=${LS_ACCESS_KEY_ID}
-export AWS_SECRET_ACCESS_KEY=${LS_SECRET_ACCESS_KEY}
-export AWS_DEFAULT_REGION=${LS_REGION}
+AWS_ACCESS_KEY_ID=$LS_ACCESS_KEY_ID
+AWS_SECRET_ACCESS_KEY=$LS_SECRET_ACCESS_KEY
+AWS_DEFAULT_REGION=$LS_REGION
 
 
 openssl genpkey -algorithm RSA -out /tmp/algashop-private-key.pem -pkeyopt rsa_keygen_bits:2048
