@@ -27,3 +27,7 @@
 	path = microservices/authorization-server
 	url = https://github.com/brenopedro/algashop-authorization-server.git
 	branch = main
+[submodule "microservices/service-registry"]
+	path = microservices/service-registry
+	url = https://github.com/brenopedro/algashop-service-registry.git
+	branch = main
