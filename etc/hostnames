@@ -18,3 +18,4 @@
 127.0.0.1 algashop-postgres
 127.0.0.1 faspay
 127.0.0.1 service-registry
+127.0.0.1 algashop-redis
